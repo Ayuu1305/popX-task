@@ -1,0 +1,50 @@
+.inputGroup {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.input {
+  width: 100%;
+  padding: 16px 12px;
+  border: 1.5px solid var(--border-color);
+  border-radius: 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  color: var(--text-dark);
+  background-color: var(--white);
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--primary-purple);
+  box-shadow: 0 0 0 3px rgba(108, 37, 255, 0.1);
+}
+
+.input::placeholder {
+  color: transparent;
+}
+
+.label {
+  position: absolute;
+  left: 12px;
+  top: 16px;
+  font-size: 15px;
+  color: var(--text-gray);
+  pointer-events: none;
+  transition: all 0.3s ease;
+  background-color: var(--white);
+  padding: 0 4px;
+}
+
+.input:focus + .label,
+.input:not(:placeholder-shown) + .label {
+  top: -10px;
+  font-size: 12px;
+  color: var(--primary-purple);
+  font-weight: 500;
+}
+
+.input:not(:focus):not(:placeholder-shown) + .label {
+  color: var(--text-gray);
+}

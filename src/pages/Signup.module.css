@@ -1,0 +1,36 @@
+.radioGroup {
+  margin-bottom: 24px;
+}
+
+.radioLabel {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+}
+
+.radioOptions {
+  display: flex;
+  gap: 20px;
+}
+
+.radioOption {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 15px;
+  color: var(--text-dark);
+}
+
+.radioOption input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+  cursor: pointer;
+  accent-color: var(--primary-purple);
+}
+
+.radioOption span {
+  user-select: none;
+}
